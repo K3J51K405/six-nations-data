@@ -1,0 +1,396 @@
+{
+ "updated": "2026-12-24",
+ "matches": {
+  "R1M1": {
+   "home": "IRE",
+   "away": "ENG",
+   "ko": "2027-02-05T20:10Z",
+   "venue": "Aviva Stadium, Dublin",
+   "tvIE": {
+    "on": [
+     "Virgin Media"
+    ],
+    "state": "expected"
+   },
+   "tvUK": {
+    "on": [
+     "ITV"
+    ],
+    "state": "confirmed"
+   },
+   "officials": [
+    "Ben O'Keeffe (New Zealand)",
+    "James Doleman (New Zealand)",
+    "Jordan Way (Australia)",
+    "Richard Kelly (New Zealand)",
+    "Eric Gauzins (France)"
+   ]
+  },
+  "R1M2": {
+   "home": "SCO",
+   "away": "ITA",
+   "ko": "2027-02-06T14:10Z",
+   "venue": "Murrayfield, Edinburgh",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "BBC"
+    ],
+    "state": "expected"
+   },
+   "officials": [
+    "Christophe Ridley (England)",
+    "Angus Gardner (Australia)",
+    "Damon Murphy (Australia)",
+    "Brett Cronan (Australia)",
+    "Andrew Jackson (England)"
+   ]
+  },
+  "R1M3": {
+   "home": "FRA",
+   "away": "WAL",
+   "ko": "2027-02-06T16:40Z",
+   "venue": "Stade de France, Saint-Denis",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV",
+     "BBC"
+    ],
+    "state": "tbc"
+   },
+   "officials": [
+    "Hollie Davidson (Scotland)",
+    "Nic Berry (Australia)",
+    "Angus Mabey (New Zealand)",
+    "Mike Adamson (Scotland)",
+    "Marius van der Westhuizen (South Africa)"
+   ]
+  },
+  "R2M1": {
+   "home": "ITA",
+   "away": "IRE",
+   "ko": "2027-02-13T14:10Z",
+   "venue": "Stadio Olimpico, Rome",
+   "tvIE": {
+    "on": [
+     "RTÉ"
+    ],
+    "state": "confirmed"
+   },
+   "tvUK": {
+    "on": [
+     "ITV",
+     "BBC"
+    ],
+    "state": "tbc"
+   },
+   "officials": [
+    "James Doleman (New Zealand)",
+    "Karl Dickson (England)",
+    "Damian Schneider (Argentina)",
+    "Glenn Newman (New Zealand)",
+    "Eric Gauzins (France)"
+   ]
+  },
+  "R2M2": {
+   "home": "SCO",
+   "away": "WAL",
+   "ko": "2027-02-13T16:40Z",
+   "venue": "Murrayfield, Edinburgh",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "BBC"
+    ],
+    "state": "expected"
+   },
+   "officials": [
+    "Eoghan Cross (Ireland)",
+    "Christophe Ridley (England)",
+    "Katsuki Furuse (Japan)",
+    "Olly Hodges (Ireland)",
+    "Tual Trainini (France)"
+   ]
+  },
+  "R2M3": {
+   "home": "ENG",
+   "away": "FRA",
+   "ko": "2027-02-14T15:10Z",
+   "venue": "Allianz Stadium, Twickenham",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV"
+    ],
+    "state": "confirmed"
+   },
+   "officials": [
+    "Angus Gardner (Australia)",
+    "Andrea Piardi (Italy)",
+    "Gianluca Gnecchi (Italy)",
+    "Brett Cronan (Australia)",
+    "Matteo Liperini (Italy)"
+   ]
+  },
+  "R3M1": {
+   "home": "WAL",
+   "away": "IRE",
+   "ko": "2027-02-20T14:10Z",
+   "venue": "Principality Stadium, Cardiff",
+   "tvIE": {
+    "on": [
+     "Virgin Media"
+    ],
+    "state": "expected"
+   },
+   "tvUK": {
+    "on": [
+     "BBC"
+    ],
+    "state": "expected"
+   },
+   "officials": [
+    "Pierre Brousset (France)",
+    "Christophe Ridley (England)",
+    "Luc Ramos (France)",
+    "Tual Trainini (France)",
+    "Mike Adamson (Scotland)"
+   ]
+  },
+  "R3M2": {
+   "home": "ENG",
+   "away": "ITA",
+   "ko": "2027-02-20T16:40Z",
+   "venue": "Allianz Stadium, Twickenham",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV"
+    ],
+    "state": "confirmed"
+   },
+   "officials": [
+    "Nika Amashukeli (Georgia)",
+    "Andrew Brace (Ireland)",
+    "Jérémy Rozier (France)",
+    "Glenn Newman (New Zealand)",
+    "Olly Hodges (Ireland)"
+   ]
+  },
+  "R3M3": {
+   "home": "FRA",
+   "away": "SCO",
+   "ko": "2027-02-21T15:10Z",
+   "venue": "Stade de France, Saint-Denis",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV",
+     "BBC"
+    ],
+    "state": "tbc"
+   },
+   "officials": [
+    "Andrea Piardi (Italy)",
+    "Eoghan Cross (Ireland)",
+    "Gianluca Gnecchi (Italy)",
+    "Matteo Liperini (Italy)",
+    "Ian Tempest (England)"
+   ]
+  },
+  "R4M1": {
+   "home": "SCO",
+   "away": "IRE",
+   "ko": "2027-03-05T20:10Z",
+   "venue": "Murrayfield, Edinburgh",
+   "tvIE": {
+    "on": [
+     "RTÉ"
+    ],
+    "state": "confirmed"
+   },
+   "tvUK": {
+    "on": [
+     "BBC"
+    ],
+    "state": "expected"
+   },
+   "officials": [
+    "Luc Ramos (France)",
+    "Pierre Brousset (France)",
+    "Jérémy Rozier (France)",
+    "Tual Trainini (France)",
+    "Andrew Jackson (England)"
+   ]
+  },
+  "R4M2": {
+   "home": "ITA",
+   "away": "FRA",
+   "ko": "2027-03-06T14:10Z",
+   "venue": "Stadio Olimpico, Rome",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV",
+     "BBC"
+    ],
+    "state": "tbc"
+   },
+   "officials": [
+    "Luke Pearce (England)",
+    "Matthew Carley (England)",
+    "Craig Evans (Wales)",
+    "Ian Tempest (England)",
+    "Mike Adamson (Scotland)"
+   ]
+  },
+  "R4M3": {
+   "home": "WAL",
+   "away": "ENG",
+   "ko": "2027-03-06T16:40Z",
+   "venue": "Principality Stadium, Cardiff",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV"
+    ],
+    "state": "confirmed"
+   },
+   "officials": [
+    "Nic Berry (Australia)",
+    "Hollie Davidson (Scotland)",
+    "Morné Ferreira (South Africa)",
+    "Marius van der Westhuizen (South Africa)",
+    "Eric Gauzins (France)"
+   ]
+  },
+  "R5M1": {
+   "home": "ITA",
+   "away": "WAL",
+   "ko": "2027-03-13T14:10Z",
+   "venue": "Stadio Olimpico, Rome",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV",
+     "BBC"
+    ],
+    "state": "tbc"
+   },
+   "officials": [
+    "Karl Dickson (England)",
+    "Pierre Brousset (France)",
+    "Sam Grove-White (Scotland)",
+    "Ian Tempest (England)",
+    "Leo Colgan (Ireland)"
+   ]
+  },
+  "R5M2": {
+   "home": "ENG",
+   "away": "SCO",
+   "ko": "2027-03-13T16:40Z",
+   "venue": "Allianz Stadium, Twickenham",
+   "tvIE": {
+    "on": [
+     "RTÉ",
+     "Virgin Media"
+    ],
+    "state": "tbc"
+   },
+   "tvUK": {
+    "on": [
+     "ITV"
+    ],
+    "state": "confirmed"
+   },
+   "officials": [
+    "Andrew Brace (Ireland)",
+    "Nika Amashukeli (Georgia)",
+    "Morné Ferreira (South Africa)",
+    "Olly Hodges (Ireland)",
+    "Matteo Liperini (Italy)"
+   ]
+  },
+  "R5M3": {
+   "home": "IRE",
+   "away": "FRA",
+   "ko": "2027-03-13T20:10Z",
+   "venue": "Aviva Stadium, Dublin",
+   "tvIE": {
+    "on": [
+     "RTÉ"
+    ],
+    "state": "confirmed"
+   },
+   "tvUK": {
+    "on": [
+     "ITV",
+     "BBC"
+    ],
+    "state": "tbc"
+   },
+   "officials": [
+    "Matthew Carley (England)",
+    "Nic Berry (Australia)",
+    "Luke Pearce (England)",
+    "Andrew Jackson (England)",
+    "Marius van der Westhuizen (South Africa)"
+   ]
+  }
+ }
+}
