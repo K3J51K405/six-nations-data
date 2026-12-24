@@ -1,11 +1,83 @@
 {
+ "season": 2027,
  "updated": "2026-12-24",
+ "free": {
+  "IE": true,
+  "UK": true
+ },
+ "lastTable": [
+  [
+   "FRA",
+   5,
+   4,
+   0,
+   1,
+   81,
+   5,
+   21
+  ],
+  [
+   "IRE",
+   5,
+   4,
+   0,
+   1,
+   38,
+   3,
+   19
+  ],
+  [
+   "SCO",
+   5,
+   3,
+   0,
+   2,
+   -1,
+   4,
+   16
+  ],
+  [
+   "ITA",
+   5,
+   2,
+   0,
+   3,
+   -38,
+   1,
+   9
+  ],
+  [
+   "ENG",
+   5,
+   1,
+   0,
+   4,
+   2,
+   4,
+   8
+  ],
+  [
+   "WAL",
+   5,
+   1,
+   0,
+   4,
+   -82,
+   2,
+   6
+  ]
+ ],
  "matches": {
   "R1M1": {
    "home": "IRE",
    "away": "ENG",
    "ko": "2027-02-05T20:10Z",
    "venue": "Aviva Stadium, Dublin",
+   "trophy": {
+    "name": "Millennium Trophy",
+    "held": "IRE"
+   },
+   "last": "England 21–42 Ireland",
    "tvIE": {
     "on": [
      "Virgin Media"
@@ -31,6 +103,11 @@
    "away": "ITA",
    "ko": "2027-02-06T14:10Z",
    "venue": "Murrayfield, Edinburgh",
+   "trophy": {
+    "name": "Cuttitta Cup",
+    "held": "ITA"
+   },
+   "last": "Italy 18–15 Scotland",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -57,6 +134,7 @@
    "away": "WAL",
    "ko": "2027-02-06T16:40Z",
    "venue": "Stade de France, Saint-Denis",
+   "last": "Wales 12–54 France",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -84,6 +162,7 @@
    "away": "IRE",
    "ko": "2027-02-13T14:10Z",
    "venue": "Stadio Olimpico, Rome",
+   "last": "Ireland 20–13 Italy",
    "tvIE": {
     "on": [
      "RTÉ"
@@ -110,6 +189,11 @@
    "away": "WAL",
    "ko": "2027-02-13T16:40Z",
    "venue": "Murrayfield, Edinburgh",
+   "trophy": {
+    "name": "Doddie Weir Cup",
+    "held": "SCO"
+   },
+   "last": "Wales 23–26 Scotland",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -136,6 +220,7 @@
    "away": "FRA",
    "ko": "2027-02-14T15:10Z",
    "venue": "Allianz Stadium, Twickenham",
+   "last": "France 48–46 England",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -162,6 +247,7 @@
    "away": "IRE",
    "ko": "2027-02-20T14:10Z",
    "venue": "Principality Stadium, Cardiff",
+   "last": "Ireland 27–17 Wales",
    "tvIE": {
     "on": [
      "Virgin Media"
@@ -187,6 +273,7 @@
    "away": "ITA",
    "ko": "2027-02-20T16:40Z",
    "venue": "Allianz Stadium, Twickenham",
+   "last": "Italy 23–18 England",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -213,6 +300,11 @@
    "away": "SCO",
    "ko": "2027-02-21T15:10Z",
    "venue": "Stade de France, Saint-Denis",
+   "trophy": {
+    "name": "Auld Alliance Trophy",
+    "held": "SCO"
+   },
+   "last": "Scotland 50–40 France",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -240,6 +332,11 @@
    "away": "IRE",
    "ko": "2027-03-05T20:10Z",
    "venue": "Murrayfield, Edinburgh",
+   "trophy": {
+    "name": "Centenary Quaich",
+    "held": "IRE"
+   },
+   "last": "Ireland 43–21 Scotland",
    "tvIE": {
     "on": [
      "RTÉ"
@@ -265,6 +362,11 @@
    "away": "FRA",
    "ko": "2027-03-06T14:10Z",
    "venue": "Stadio Olimpico, Rome",
+   "trophy": {
+    "name": "Garibaldi Trophy",
+    "held": "FRA"
+   },
+   "last": "France 33–8 Italy",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -292,6 +394,7 @@
    "away": "ENG",
    "ko": "2027-03-06T16:40Z",
    "venue": "Principality Stadium, Cardiff",
+   "last": "England 48–7 Wales",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -318,6 +421,7 @@
    "away": "WAL",
    "ko": "2027-03-13T14:10Z",
    "venue": "Stadio Olimpico, Rome",
+   "last": "Wales 31–17 Italy",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -345,6 +449,11 @@
    "away": "SCO",
    "ko": "2027-03-13T16:40Z",
    "venue": "Allianz Stadium, Twickenham",
+   "trophy": {
+    "name": "Calcutta Cup",
+    "held": "SCO"
+   },
+   "last": "Scotland 31–20 England",
    "tvIE": {
     "on": [
      "RTÉ",
@@ -371,6 +480,11 @@
    "away": "FRA",
    "ko": "2027-03-13T20:10Z",
    "venue": "Aviva Stadium, Dublin",
+   "trophy": {
+    "name": "Solidarity Trophy",
+    "held": "FRA"
+   },
+   "last": "France 36–14 Ireland",
    "tvIE": {
     "on": [
      "RTÉ"
