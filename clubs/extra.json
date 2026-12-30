@@ -168,6 +168,24 @@
     "S4C",
     "BBC iPlayer"
    ]
+  },
+  "272073|25967|25912": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "272073|25966|143736": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "271937|25965|25918": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
   }
  },
  "officials": {
@@ -232,6 +250,69 @@
     "Andrew Brace (Ireland)",
     "Tomas O'Sullivan (Ireland)",
     "Leo Colgan (Ireland)"
+   ]
+  },
+  "270559|119318|270567": {
+   "date": "2027-01-02",
+   "names": [
+    "Adrien Marbot (France)",
+    "Christophe Bultet (France)",
+    "Julien Camus (France)",
+    "Julien Castaignède (France)"
+   ]
+  },
+  "270559|143737|25920": {
+   "date": "2027-01-02",
+   "names": [
+    "Benoît Rousselet (France)",
+    "Rémi Aiguebonne (France)",
+    "Vincent Chouquet (France)",
+    "Baptiste Assémat (France)"
+   ]
+  },
+  "270559|25917|289337": {
+   "date": "2027-01-02",
+   "names": [
+    "Jonathan Gasnier (France)",
+    "Damien Dauvissat (France)",
+    "Benoît Lapassade (France)",
+    "Laurent Sclafer (France)"
+   ]
+  },
+  "270559|143736|99855": {
+   "date": "2027-01-02",
+   "names": [
+    "Kévin Bralley (France)",
+    "Stéphane Crapoix (France)",
+    "Adrien Maset (France)",
+    "Mathieu Noirot (France)"
+   ]
+  },
+  "270559|25921|25916": {
+   "date": "2027-01-02",
+   "names": [
+    "Pierre Bru (France)",
+    "David Beun (France)",
+    "Thomas Dufau-Dussarrat (France)",
+    "Christophe Berdos (France)"
+   ]
+  },
+  "270559|25912|25922": {
+   "date": "2027-01-02",
+   "names": [
+    "Jérémy Rozier (France)",
+    "Cyrille Boulay (France)",
+    "Stéphane Coulon (France)",
+    "Tual Trainini (France)"
+   ]
+  },
+  "270559|25986|25918": {
+   "date": "2027-01-03",
+   "names": [
+    "Pierre Brousset (France)",
+    "Hugo Dutreuilh (France)",
+    "Flavien Hourquet (France)",
+    "Éric Gauzins (France)"
    ]
   }
  }
