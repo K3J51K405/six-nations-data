@@ -1,0 +1,238 @@
+{
+ "season": 2027,
+ "updated": "2026-12-30",
+ "tv": {
+  "270557|25923|25925": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25961|25958": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25958|25961": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25925|25923": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25967|25925": {
+   "IE": [
+    "TG4"
+   ],
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25923|25926": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25925|25927": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25968|25923": {
+   "IE": [
+    "TG4"
+   ],
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25923|25965": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25924|25927": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25966|25924": {
+   "IE": [
+    "TG4"
+   ],
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25923|25958": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25958|25925": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25962|25925": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25923|25967": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25961|25923": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25925|25926": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25951|25925": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25953|25923": {
+   "IE": [
+    "TG4"
+   ]
+  },
+  "270557|25965|25968": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25952|25966": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25967|25926": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25966|25958": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25967|25952": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25968|25953": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25965|25953": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25966|25968": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25968|25927": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  },
+  "270557|25967|25962": {
+   "UK": [
+    "S4C",
+    "BBC iPlayer"
+   ]
+  }
+ },
+ "officials": {
+  "270557|25961|25958": {
+   "date": "2027-01-02",
+   "names": [
+    "Morné Ferreira (South Africa)",
+    "Hanru van Rooyen (South Africa)",
+    "Sean Muller (South Africa)",
+    "Marius van der Westhuizen (South Africa)"
+   ]
+  },
+  "270557|167124|25952": {
+   "date": "2027-01-02",
+   "names": [
+    "Andrew Cole (Ireland)",
+    "Gianluca Gnecchi (Italy)",
+    "Max Weston (Italy)",
+    "Colin Stanley (Ireland)"
+   ]
+  },
+  "270557|25966|25967": {
+   "date": "2027-01-02",
+   "names": [
+    "Ben Breakspear (Wales)",
+    "Craig Evans (Wales)",
+    "Rhys Jones (Wales)",
+    "Jenny Davies (Wales)"
+   ]
+  },
+  "270557|25923|25925": {
+   "date": "2027-01-02",
+   "names": [
+    "Robbie Jenkinson (Ireland)",
+    "Jack MacNeice (Ireland)",
+    "Padraic Reidy (Ireland)",
+    "Paul Haycock (Ireland)"
+   ]
+  },
+  "270557|25951|25927": {
+   "date": "2027-01-02",
+   "names": [
+    "Ben Connor (Wales)",
+    "Jonny MacKenzie (Scotland)",
+    "David Young (Scotland)",
+    "Aled Griffiths (Wales)"
+   ]
+  },
+  "270557|25965|25968": {
+   "date": "2027-01-02",
+   "names": [
+    "Adam Jones (Wales)",
+    "Carwyn Sion (Wales)",
+    "Marcus Caudle (Wales)",
+    "Keith David (Wales)"
+   ]
+  },
+  "270557|25924|25926": {
+   "date": "2027-01-02",
+   "names": [
+    "Eoghan Cross (Ireland)",
+    "Andrew Brace (Ireland)",
+    "Tomas O'Sullivan (Ireland)",
+    "Leo Colgan (Ireland)"
+   ]
+  }
+ }
+}
