@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "tv": {
   "270557|25923|25925": {
    "IE": [
@@ -313,6 +313,60 @@
     "Hugo Dutreuilh (France)",
     "Flavien Hourquet (France)",
     "Éric Gauzins (France)"
+   ]
+  },
+  "270557|25962|25953": {
+   "date": "2027-01-03",
+   "names": [
+    "Christopher Allison (South Africa)",
+    "Griffin Colby (South Africa)",
+    "Stephan Geldenhuys (South Africa)",
+    "Quinton Immelman (South Africa)"
+   ]
+  },
+  "267979|25900|25899": {
+   "date": "2027-01-01",
+   "names": [
+    "Karl Dickson (England)",
+    "Richard Gordon (England)",
+    "Veryan Boscawen (England)",
+    "Dean Richards (England)"
+   ]
+  },
+  "267979|25909|25898": {
+   "date": "2027-01-02",
+   "names": [
+    "Sara Cox (England)",
+    "Christophe Ridley (England)",
+    "Jonathan Healy (England)",
+    "Andrew Jackson (England)"
+   ]
+  },
+  "267979|25903|116227": {
+   "date": "2027-01-02",
+   "names": [
+    "Luke Pearce (England)",
+    "Alex Thomas (England)",
+    "Mike Woods (England)",
+    "Hamish Smales (England)"
+   ]
+  },
+  "267979|25906|25901": {
+   "date": "2027-01-02",
+   "names": [
+    "Joe James (England)",
+    "Henry Pearson (England)",
+    "John Meredith (England)",
+    "Peter Allan (England)"
+   ]
+  },
+  "267979|25907|25908": {
+   "date": "2027-01-03",
+   "names": [
+    "Harry Walbaum (England)",
+    "Anthony Woodthorpe (England)",
+    "Greg Macdonald (England)",
+    "Matthew Carley (England)"
    ]
   }
  }
